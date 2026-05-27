@@ -17,8 +17,6 @@ import jakarta.persistence.TemporalType;
 @Entity
 @Table(name="postagem")
 public class Postagem {
-
-
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private long id;

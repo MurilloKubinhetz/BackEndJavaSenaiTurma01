@@ -12,7 +12,7 @@ public class UsuarioLogin {
 	@Id
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
 	private long id;
-	private String name;
+	private String nome;
 	private String usuario;
 	private String senha;
 	private String token;
@@ -24,11 +24,11 @@ public class UsuarioLogin {
 	public void setId(long id) {
 		this.id = id;
 	}
-	public String getName() {
-		return name;
+	public String getNome() {
+		return nome;
 	}
-	public void setName(String name) {
-		this.name = name;
+	public void setNome(String nome) {
+		this.nome = nome;
 	}
 	public String getUsuario() {
 		return usuario;
